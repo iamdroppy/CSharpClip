@@ -1,0 +1,7 @@
+﻿services:
+  csharpclip.sample:
+    image: csharpclip.sample
+    build:
+      context: .
+      dockerfile: CSharpClip.Sample/Dockerfile
+
